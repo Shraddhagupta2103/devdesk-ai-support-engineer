@@ -22,7 +22,7 @@ def load_documents():
         text = file_path.read_text(encoding="utf-8")
 
         documents.append({
-            "source": str(file_path),
+            "source": file_path.name,
             "text": text
         })
 
