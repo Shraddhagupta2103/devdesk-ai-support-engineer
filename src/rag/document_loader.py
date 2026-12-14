@@ -23,7 +23,7 @@ def load_documents():
         )
 
         documents.append({
-            "source": str(file_path),
+            "source": file_path.name,
             "text": text
         })
 
