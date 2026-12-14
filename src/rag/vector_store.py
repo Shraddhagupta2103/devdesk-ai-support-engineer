@@ -6,9 +6,9 @@ from sentence_transformers import SentenceTransformer
 
 
 # Your data folder
-DOCUMENTS_DIR = Path(
-    r"C:\Users\Smart-Computer\PycharmProjects\ai-support-engineer\scripts\data"
-)
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+DOCUMENTS_DIR = PROJECT_ROOT / "scripts" / "data"
 
 # Where we will save the vector database
 VECTOR_STORE_DIR = DOCUMENTS_DIR / "vector_store"
