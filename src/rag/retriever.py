@@ -6,8 +6,10 @@ from sentence_transformers import SentenceTransformer
 
 
 # Your vector store path
-VECTOR_STORE_DIR = Path(
-    r"C:\Users\Smart-Computer\PycharmProjects\ai-support-engineer\scripts\data\vector_store"
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+VECTOR_STORE_DIR = (
+    PROJECT_ROOT / "scripts" / "data" / "vector_store"
 )
 
 
