@@ -2,9 +2,11 @@ from pathlib import Path
 
 
 # Location of our knowledge base
-DOCUMENTS_DIR = Path(
-    r"C:\Users\Smart-Computer\PycharmProjects\ai-support-engineer\scripts\data"
-)
+# Project root directory
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+
+# Location of our knowledge base
+DOCUMENTS_DIR = PROJECT_ROOT / "scripts" / "data"
 
 
 def load_documents():
